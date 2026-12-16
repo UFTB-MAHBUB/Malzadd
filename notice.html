@@ -1,16 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>System Security Notice</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
 
-    <meta http-equiv="refresh" content="0; url=https://www.facebook.com">
-    <title>Redirecting to YouTube...</title>
-    <script>
+    body {
+      background-color: #f3f2f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #323130;
+    }
 
-        window.location.replace("https://www.facebook.com");
-    </script>
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 460px;
+      padding: 36px;
+      border-radius: 4px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+      border-top: 6px solid #d13438;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+      font-size: 20px;
+      font-weight: 600;
+      color: #5e5e5e;
+    }
+
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 10px);
+      gap: 2px;
+    }
+
+    .logo-grid span {
+      width: 10px;
+      height: 10px;
+      display: block;
+    }
+
+    .sq1 { background: #f25022; }
+    .sq2 { background: #7fba00; }
+    .sq3 { background: #00a4ef; }
+    .sq4 { background: #ffb900; }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #a4262c;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .details-box {
+      background: #faf9f8;
+      border: 1px solid #edebe9;
+      padding: 12px;
+      font-size: 13px;
+      margin-bottom: 24px;
+      border-radius: 2px;
+    }
+
+    .details-box strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 10px 16px;
+      background-color: #0067b8;
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #005da6;
+    }
+
+    /* Hidden prank reveal using CSS only */
+    #reveal-toggle {
+      display: none;
+    }
+
+    .prank-reveal {
+      display: none;
+      margin-top: 16px;
+      padding: 12px;
+      background-color: #dff6dd;
+      color: #107c10;
+      border-radius: 2px;
+      font-size: 14px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    #reveal-toggle:checked ~ .prank-reveal {
+      display: block;
+    }
+  </style>
 </head>
 <body>
-    <p>Redirecting to video... <a href="https://www.facebook.com">Click here</a> if it doesn't open automatically</p>
+
+  <div class="card">
+    <div class="brand">
+      <div class="logo-grid">
+        <span class="sq1"></span>
+        <span class="sq2"></span>
+        <span class="sq3"></span>
+        <span class="sq4"></span>
+      </div>
+      <span>Macrosoft Security</span>
+    </div>
+
+    <h1>Unusual Data Transfer Detected</h1>
+    <p>Our automated systems detected that your data were recently shared with Redmi Tab 2 pro , location: Near Bangladesh.</p>
+
+    <div class="details-box">
+      <strong>Incident Summary:</strong>
+      Reason: The android device you connected with your PC was compromised<br>
+      Status: Unsafe
+    </div>
+
+    <input type="checkbox" id="reveal-toggle">
+    <label for="reveal-toggle" class="btn" on click=setTimeout()>Secure My Account Immediately</label>
+
+    <div class="prank-reveal">
+      We are taking necessary steps. We will let you know soon
+    </div>
+  </div>
+  
+  <script>
+  setTimeout(() => {
+        window.location.href = "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account";
+      }, 2000);
+  </script>
+
 </body>
 </html>
