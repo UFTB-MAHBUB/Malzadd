@@ -1,167 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>System Security Notice</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-
-    body {
-      background-color: #f3f2f1;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      color: #323130;
-    }
-
-    .card {
-      background: #ffffff;
-      width: 100%;
-      max-width: 460px;
-      padding: 36px;
-      border-radius: 4px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
-      border-top: 6px solid #d13438;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 24px;
-      font-size: 20px;
-      font-weight: 600;
-      color: #5e5e5e;
-    }
-
-    .logo-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 10px);
-      gap: 2px;
-    }
-
-    .logo-grid span {
-      width: 10px;
-      height: 10px;
-      display: block;
-    }
-
-    .sq1 { background: #f25022; }
-    .sq2 { background: #7fba00; }
-    .sq3 { background: #00a4ef; }
-    .sq4 { background: #ffb900; }
-
-    h1 {
-      font-size: 22px;
-      margin-bottom: 12px;
-      color: #a4262c;
-    }
-
-    p {
-      font-size: 14px;
-      line-height: 1.5;
-      margin-bottom: 16px;
-    }
-
-    .details-box {
-      background: #faf9f8;
-      border: 1px solid #edebe9;
-      padding: 12px;
-      font-size: 13px;
-      margin-bottom: 24px;
-      border-radius: 2px;
-    }
-
-    .details-box strong {
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    .btn {
-      display: inline-block;
-      width: 100%;
-      padding: 10px 16px;
-      background-color: #0067b8;
-      color: #ffffff;
-      text-align: center;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-      border: none;
-      border-radius: 2px;
-      cursor: pointer;
-    }
-
-    .btn:hover {
-      background-color: #005da6;
-    }
-
-    /* Hidden prank reveal using CSS only */
-    #reveal-toggle {
-      display: none;
-    }
-
-    .prank-reveal {
-      display: none;
-      margin-top: 16px;
-      padding: 12px;
-      background-color: #dff6dd;
-      color: #107c10;
-      border-radius: 2px;
-      font-size: 14px;
-      text-align: center;
-      font-weight: 600;
-    }
-
-    #reveal-toggle:checked ~ .prank-reveal {
-      display: block;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Firewall Warning</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f3f3f3;font:15px/1.5 "Segoe UI",system-ui,sans-serif;color:#1b1b1b}
+.demo{position:fixed;top:0;left:0;right:0;background:#fff4ce;text-align:center;padding:8px}
+.box{width:min(420px,86vw);background:#fff;border:1px solid #ddd;border-radius:8px;padding:24px;box-shadow:0 8px 32px #0002}
+.box::before{content:"Windows Firewall";display:block;font-size:12px;color:#666}
+h2{font-size:20px;font-weight:600}
+button{border:1px solid #ccc;border-radius:4px;padding:7px 24px;margin:8px 8px 0 0;font:inherit;background:#fff;cursor:pointer}
+button:hover{filter:brightness(.95)}
+#block{background:#0f5fb8;border-color:#0f5fb8;color:#fff}
+.spin{width:32px;height:32px;border:4px solid #ddd;border-top-color:#0f5fb8;border-radius:50%;animation:s 1s linear infinite}
+.bar{height:4px;background:#ddd}
+.bar i{display:block;height:100%;background:#0f5fb8;animation:f 5s linear forwards}
+@keyframes s{to{transform:rotate(360deg)}}
+@keyframes f{from{width:0}to{width:100%}}
+</style>
 </head>
 <body>
 
-  <div class="card">
-    <div class="brand">
-      <div class="logo-grid">
-        <span class="sq1"></span>
-        <span class="sq2"></span>
-        <span class="sq3"></span>
-        <span class="sq4"></span>
-      </div>
-      <span>Macrosoft Security</span>
-    </div>
-
-    <h1>Unusual Data Transfer Detected</h1>
-    <p>Our automated systems detected that your data were recently shared with Redmi Tab 2 pro , location: Near Bangladesh.</p>
-
-    <div class="details-box">
-      <strong>Incident Summary:</strong>
-      Reason: The android device you connected with your PC was compromised<br>
-      Status: Unsafe.
-    </div>
-
-    <input type="checkbox" id="reveal-toggle">
-    <label for="reveal-toggle" class="btn" onclick="sazzadPagol()">Secure My Account Immediately</label>
-
-    <div class="prank-reveal">
-      We are taking necessary steps. We will let you know soon
-    </div>
-  </div>
+<main class="box" id="box" aria-live="polite">
   
-  <script>
-  function sazzadPagol(){
-  setTimeout(() => {
-        window.location.href = "https://support.microsoft.com/en-us/accounts-billing/manage/how-to-recover-a-hacked-or-compromised-microsoft-account";
-      }, 2000);
-      }
-  </script>
+  <h2>Warning! Your MAC address has been compromised</h2>
+  <p>Someone accessed your data. Do you want to block?</p>
+  <button id="block">Block</button>
+  <button id="cancel">Cancel</button>
+</main>
+<script>
+const box = document.getElementById('box');
+document.getElementById('cancel').onclick = () =>
+  window.open("https://www.microsoft.com/help");
 
+document.getElementById('block').onclick = () => {
+  box.innerHTML = `<div class="spin"></div><h2 id="msg">Blocking intruder...</h2>
+    <div class="bar"><i></i></div>`;
+  const msg = document.getElementById('msg');
+  setTimeout(() => msg.textContent = 'Securing your data...', 1700);
+  setTimeout(() => msg.textContent = 'Changing MAC address...', 3400);
+  setTimeout(() => {
+    box.classList.add('safe');
+    box.innerHTML = `<h2>You are now safe</h2>
+      <p>We changed your MAC address. In future, don't share your MAC address.</p>
+      <small><a href="https://support.microsoft.com/en-us/Search/results?query=Mac%20address">Learn More</a></small><br>
+      `;
+  }, 5000);
+  
+  setTimeout(() => {
+
+window.open("https://support.microsoft.com/en-us/Search/results?query=Mac%20address");
+}, 10000);
+};
+
+
+</script>
 </body>
 </html>
