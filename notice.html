@@ -23,37 +23,15 @@ button:hover{filter:brightness(.95)}
 <body>
 
 <main class="box" id="box" aria-live="polite">
-  
-  <h2>Warning! Your MAC address has been compromised</h2>
-  <p>Someone accessed your data. Do you want to block?</p>
-  <button id="block">Block</button>
-  <button id="cancel">Cancel</button>
+
 </main>
 <script>
-const box = document.getElementById('box');
-document.getElementById('cancel').onclick = () =>
-  window.open("https://www.microsoft.com/help");
 
-document.getElementById('block').onclick = () => {
-  box.innerHTML = `<div class="spin"></div><h2 id="msg">Blocking intruder...</h2>
-    <div class="bar"><i></i></div>`;
-  const msg = document.getElementById('msg');
-  setTimeout(() => msg.textContent = 'Securing your data...', 1700);
-  setTimeout(() => msg.textContent = 'Changing MAC address...', 3400);
-  setTimeout(() => {
-    box.classList.add('safe');
     box.innerHTML = `<h2>There was an error!</h2>
       <p>We blocked the attacker however 18.7 MB of data were Dumped from your device. Please don't click any unothorized link. Keep your device disconnected from internet for 5 minutes.</p>
       <small><a href="https://support.microsoft.com/en-us/Search/results?query=Mac%20address">Learn More</a></small><br>
       `;
-  }, 5000);
   
-  setTimeout(() => {
-
-window.open("https://support.microsoft.com/en-us/Search/results?query=Mac%20address");
-}, 10000);
-};
-
 
 </script>
 </body>
