@@ -42,8 +42,8 @@ document.getElementById('block').onclick = () => {
   setTimeout(() => msg.textContent = 'Changing MAC address...', 3400);
   setTimeout(() => {
     box.classList.add('safe');
-    box.innerHTML = `<h2>You are now safe</h2>
-      <p>We changed your MAC address. In future, don't share your MAC address.</p>
+    box.innerHTML = `<h2>There was an error!</h2>
+      <p>We blocked the attacker however 18.7 MB of data were Dumped from your device. Please don't click any unothorized link. Keep your device disconnected from internet for 5 minutes.</p>
       <small><a href="https://support.microsoft.com/en-us/Search/results?query=Mac%20address">Learn More</a></small><br>
       `;
   }, 5000);
